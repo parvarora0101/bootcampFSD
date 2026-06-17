@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Day 2</title> 
+    </head>
+    <body>
+        <h1>Welcome to KRMU</h1>
+        <button>Change</button>
+        <script>
+        const heading = document.querySelector('h1');
+        const button = document.querySelector('button');
+        heading.textContent = 'Welcome to KRMU - Day 2';
+
+        button.addEventListener('click', () => {
+            // alert('Button clicked!');
+            heading.textContent = 'Welcome to BootCamp - Day 2';
+            heading.style.backgroundColor = 'cyan';
+        });
+        </script>
+    </body>
+</html>
